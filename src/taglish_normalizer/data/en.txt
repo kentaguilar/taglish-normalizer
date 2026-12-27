@@ -1,0 +1,16 @@
+# Common English words, separated by spaces or new lines.
+i you he she it we they me him her us them my your his its our their this that these those
+a an the and or but if because so of in on for with from to by as about after before not no yes
+is am are was were be been do does did have has had can could will would should may must
+what who where when why how all some many more most very just only also too now then here there today tomorrow yesterday tonight
+go going come get got make made take give see know think want need like love hate say tell ask work play read write
+please thanks thank sorry okay ok hello hi bye good great nice bad best better new old big small late early free sure really right
+time day week month year hour morning night birthday party class school office home work job boss meeting project deadline exam
+phone load text message call chat email internet wifi signal online offline app website link password account post share comment
+download upload update install search google print scan save send edit delete click check order deliver delivery cancel refund
+price discount sale store stock item cash payment pay buy sell shop customer
+drive park commute traffic jeep taxi grab bus car road
+movie music video game photo picture selfie live stream tv
+stress stressed busy tired happy sad excited bored hungry sick crush friend friends baby bro sis
+food coffee milk tea rice chicken pizza lunch dinner breakfast snack
+wait way course course god lie honest soon possible gonna

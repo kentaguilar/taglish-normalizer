@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taglish-normalizer"
+version = "0.1.0"
+description = "Turn Tagalog-English text-speak into readable text. No dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Kent Aguilar" }]
+keywords = ["taglish", "tagalog", "filipino", "nlp", "text-normalization", "code-switching"]
+
+[project.scripts]
+taglish = "taglish_normalizer.cli:main"
+
+[tool.setuptools.package-data]
+taglish_normalizer = ["data/*"]
